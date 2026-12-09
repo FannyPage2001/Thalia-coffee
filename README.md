@@ -3,6 +3,9 @@
 Data Analytics Bootcamp project – Le Wagon (December 2026)
 
 Thalia Coffee is a coffee shop chain with three locations in New York: **Times Square**, **Financial District** and **Queens**. This project analyses their April 2019 data to understand how the business performs and where it can grow.
+## Dashboard
+
+[Thalia Coffee – Data Studio](https://datastudio.google.com/reporting/355408f9-3b77-4fca-95e4-fe6aa25177b9)
 
 ## Business question
 
@@ -12,9 +15,9 @@ To answer it, the project is split into three parts:
 
 | Part | Focus | Branch | Author |
 |------|-------|--------|--------|
-| Operations | Perishable inventory and food waste | `operation_waste_analysis` | Fanny Page |
-| Marketing | Customer segmentation and marketing strategies | `...` | Lara Champagne |
-| Finance | Revenue, gross profit and store performance | `...` | Zoen Fejer |
+| Operations | Perishable inventory and food waste | `operation_waste_analysis` | [Fanny Page](https://github.com/FannyPage2001) |
+| Marketing | Customer segmentation and marketing strategies | `...` | [Lara Champagne](https://github.com/larachampagne) |
+| Finance | Revenue, gross profit and store performance | `...` | [Zoen Fejer](https://github.com/zoenfejer) |
 
 ## Data source
 
@@ -59,10 +62,10 @@ thalia-coffee/
 
 Each part has its own folder with its own README and SQL queries.
 
-## Dashboard
-
-[Thalia Coffee – Data Studio](https://datastudio.google.com/reporting/355408f9-3b77-4fca-95e4-fe6aa25177b9)
+## Authors
 
 ## Authors
 
-Lara Champagne, Zoen Fejer, Fanny Page
+- [Fanny Page](https://github.com/FannyPage2001)
+- [Lara Champagne](https://github.com/larachampagne)
+- [Zoen Fejer](https://github.com/zoenfejer)
