@@ -64,8 +64,6 @@ Each part has its own folder with its own README and SQL queries.
 
 ## Authors
 
-## Authors
-
 - [Fanny Page](https://github.com/FannyPage2001)
 - [Lara Champagne](https://github.com/larachampagne)
 - [Zoen Fejer](https://github.com/zoenfejer)
