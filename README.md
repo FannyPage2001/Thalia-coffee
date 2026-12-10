@@ -17,7 +17,7 @@ To answer it, the project is split into three parts:
 |------|-------|--------|--------|
 | Operations | Perishable inventory and food waste | `operation_waste_analysis` | [Fanny Page](https://github.com/FannyPage2001) |
 | Marketing | Customer segmentation and marketing strategies | `...` | [Lara Champagne](https://github.com/larachampagne) |
-| Finance | Revenue, gross profit and store performance | `...` | [Zoen Fejer](https://github.com/zoenfejer) |
+| Finance | Revenue, gross profit and store performance | `finance` | [Zoen Fejer](https://github.com/zoenfejer) |
 
 ## Data source
 
@@ -57,7 +57,7 @@ thalia-coffee/
 ├── README.md
 ├── operation_waste_analysis/
 ├── ...   (marketing branch)
-└── ...   (finance branch)
+└── finance/
 ```
 
 Each part has its own folder with its own README and SQL queries.
